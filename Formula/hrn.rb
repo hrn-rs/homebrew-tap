@@ -12,12 +12,12 @@ class Hrn < Formula
   # The other two combinations reuse those urls and are refused by depends_on arch.
   on_macos do
     on_arm do
-      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.1/hrn-aarch64-apple-darwin.tar.gz"
-      sha256 "4c72ab0d5cdf05c45765c5337c325d203d03af1b0b08c444bea46acadf5a047e"
+      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.2/hrn-aarch64-apple-darwin.tar.gz"
+      sha256 "8e554f20dcc910bb25e618143d03105488560d5064dc5e0dfef2a8983fdb916f"
     end
     on_intel do
-      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.1/hrn-aarch64-apple-darwin.tar.gz"
-      sha256 "4c72ab0d5cdf05c45765c5337c325d203d03af1b0b08c444bea46acadf5a047e"
+      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.2/hrn-aarch64-apple-darwin.tar.gz"
+      sha256 "8e554f20dcc910bb25e618143d03105488560d5064dc5e0dfef2a8983fdb916f"
     end
 
     depends_on arch: :arm64
@@ -25,12 +25,12 @@ class Hrn < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.1/hrn-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3c7484d081f0372bf2e03e7589b72087e10ce17231db6fff48a9c90966b0f038"
+      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.2/hrn-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ef82805497a703f7ba585f573119398d86e4cf40ffa46166728380348bccee00"
     end
     on_intel do
-      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.1/hrn-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3c7484d081f0372bf2e03e7589b72087e10ce17231db6fff48a9c90966b0f038"
+      url "https://github.com/hrn-rs/hrn/releases/download/v0.1.2/hrn-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ef82805497a703f7ba585f573119398d86e4cf40ffa46166728380348bccee00"
     end
 
     depends_on arch: :x86_64
