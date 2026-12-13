@@ -1,0 +1,30 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew test-bot --only-tap-syntax
+
+  formula:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+        formula: [hrn, hrn-desk]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - name: Audit
+        run: brew audit --strict --online hrn-rs/tap/${{ matrix.formula }}
+      - name: Install
+        run: brew install hrn-rs/tap/${{ matrix.formula }}
+      - name: Test
+        run: brew test hrn-rs/tap/${{ matrix.formula }}
