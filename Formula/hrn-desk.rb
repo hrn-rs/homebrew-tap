@@ -12,12 +12,12 @@ class HrnDesk < Formula
   # The other two combinations reuse those urls and are refused by depends_on arch.
   on_macos do
     on_arm do
-      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.3/hrn-desk-aarch64-apple-darwin.tar.gz"
-      sha256 "b8bc9cdeed460433921c373fbd000c55ae97ed11ea39c033e011e80c25604e69"
+      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.4/hrn-desk-aarch64-apple-darwin.tar.gz"
+      sha256 "bc00c728e2d829b92e02f620875d49ca10f4ded1be9fb58abc01000b51a18b6f"
     end
     on_intel do
-      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.3/hrn-desk-aarch64-apple-darwin.tar.gz"
-      sha256 "b8bc9cdeed460433921c373fbd000c55ae97ed11ea39c033e011e80c25604e69"
+      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.4/hrn-desk-aarch64-apple-darwin.tar.gz"
+      sha256 "bc00c728e2d829b92e02f620875d49ca10f4ded1be9fb58abc01000b51a18b6f"
     end
 
     depends_on arch: :arm64
@@ -25,12 +25,12 @@ class HrnDesk < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.3/hrn-desk-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2987fa937ab88338889a2b6eadcb0dfca10d946f9e33ce2083e88d7937b7d2df"
+      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.4/hrn-desk-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5d1881aad73359865b061974253022da010c6c890295ae428541795d7ffc3125"
     end
     on_intel do
-      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.3/hrn-desk-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2987fa937ab88338889a2b6eadcb0dfca10d946f9e33ce2083e88d7937b7d2df"
+      url "https://github.com/hrn-rs/hrn-desk/releases/download/v0.1.4/hrn-desk-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5d1881aad73359865b061974253022da010c6c890295ae428541795d7ffc3125"
     end
 
     depends_on "patchelf" => :build
